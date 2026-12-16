@@ -11,6 +11,7 @@ nav:
   - Pokročilé metody TK: advanced.md
   - Data: data.md
   # - Hodnocení: hodnoceni.md
+  - Otázky ke zkoušce: otazky.md
 plugins:
   - search
   - glightbox:
