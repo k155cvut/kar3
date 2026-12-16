@@ -1,4 +1,4 @@
-# ÚLoha V – Webová mapová aplikace s využitím builderů (semestrální práce)
+# Úloha V – Webová mapová aplikace s využitím builderů (semestrální práce)
 
 ## Zadání a požadavky
   
@@ -29,4 +29,4 @@ motivaci nebo zájem na tématu, použitá data a metody jejich sběru/získán�
 
 ## Termín
 
-Pěti- až osmiminutová **prezentace** výsledné webové mapové aplikace proběhne poslední cvičení a přednášku v semestru.
+Pěti- až osmiminutová **prezentace** výsledné webové mapové aplikace proběhne v pondělí 4. ledna od 10 hodin.
