@@ -9,3 +9,6 @@
     Váš prohlížeč nepodporuje zobrazení PDF. <a href="../assets/KAR3_okruhy_ke_zk_2026.pdf">Stáhněte si dokument zde</a>.
   </iframe>
 </div>
+<br>
+Stáhněte zde: [otázky](../assets/KAR3_okruhy_ke_zk_2026.pdf)
+
